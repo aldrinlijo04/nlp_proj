@@ -1,0 +1,6 @@
+spacy
+streamlit
+pymupdf
+python-docx
+pandas
+pdfplumber
